@@ -1,0 +1,5 @@
+*{box-sizing:border-box;font-family:Arial,sans-serif}body{margin:0;background:#eef2ff;color:#172554}
+header{background:#1d4ed8;color:#fff;padding:28px;text-align:center}main{max-width:760px;margin:auto;padding:20px}
+.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+select,button{padding:11px;border-radius:8px;border:1px solid #bbb}button{background:#1d4ed8;color:#fff;border:0;cursor:pointer;margin:4px}
+.card{background:#fff;border-radius:14px;padding:24px;box-shadow:0 2px 10px #0002}#qTopic{color:#1d4ed8;font-weight:bold}

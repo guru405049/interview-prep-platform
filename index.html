@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interview Prep Platform</title><link rel="stylesheet" href="styles.css"></head>
+<body><header><h1>🎯 Interview Prep</h1><p>DSA, OOP and SQL practice for freshers</p></header>
+<main>
+<section class="toolbar">
+<select id="topic"><option value="">All topics</option><option>DSA</option><option>OOP</option><option>SQL</option></select>
+<button onclick="nextCard()">Next question</button><span id="score"></span></section>
+<section class="card"><p id="qTopic"></p><h2 id="question">Press Next question</h2>
+<button onclick="toggleAnswer()">Show answer</button><p id="answer" hidden></p>
+<div><button onclick="mark(true)">I knew it ✓</button>
+<button onclick="mark(false)">Revise again</button></div></section>
+</main><script src="app.js"></script></body></html>
